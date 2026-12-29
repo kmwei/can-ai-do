@@ -1,0 +1,99 @@
+{
+  "software": "Excel",
+  "aliases": [
+    "excel",
+    "Excel"
+  ],
+  "tasks": [
+    {
+      "id": "excel-1",
+      "title": "Generate sales reports",
+      "zh": "自动生成销售报表",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    },
+    {
+      "id": "excel-2",
+      "title": "Merge worksheets",
+      "zh": "合并多个工作表",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    },
+    {
+      "id": "excel-3",
+      "title": "Clean spreadsheet data",
+      "zh": "批量清洗数据",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    },
+    {
+      "id": "excel-4",
+      "title": "Create a pivot table",
+      "zh": "创建数据透视表",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    },
+    {
+      "id": "excel-5",
+      "title": "Chart trends",
+      "zh": "生成趋势图表",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    },
+    {
+      "id": "excel-6",
+      "title": "Find duplicate records",
+      "zh": "检测重复记录",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    },
+    {
+      "id": "excel-7",
+      "title": "Compare spreadsheets",
+      "zh": "对比两份表格",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    },
+    {
+      "id": "excel-8",
+      "title": "Fill formulas",
+      "zh": "批量填充公式",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    },
+    {
+      "id": "excel-9",
+      "title": "Split workbook by department",
+      "zh": "按部门拆分工作簿",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    },
+    {
+      "id": "excel-10",
+      "title": "Analyze monthly cash flow",
+      "zh": "分析月度收支",
+      "methods": [
+        "COM API",
+        "VBA"
+      ]
+    }
+  ]
+}

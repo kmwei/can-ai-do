@@ -1,0 +1,13 @@
+{
+  "task": "sap2000-1",
+  "software": "SAP2000",
+  "title": "Create a 3D frame model",
+  "method": "COM API",
+  "version": "Unknown (not detected)",
+  "status": "blocked",
+  "acceptance": "Find a registered API and verify a frame model.",
+  "observed": "COM lookup returned 0x800401F3 on the test machine. No model was created. This does not establish incompatibility.",
+  "steps": "Check installed executable, API registration and licensing before testing on an isolated model.",
+  "platform": "Windows",
+  "tested_at": "2026-12-29"
+}

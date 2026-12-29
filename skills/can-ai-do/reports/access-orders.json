@@ -1,0 +1,13 @@
+{
+  "task": "access-orders",
+  "software": "Microsoft Access",
+  "title": "Create linked orders and validate rollback",
+  "method": "COM / DAO",
+  "version": "16.0 build 19127",
+  "status": "passed",
+  "acceptance": "Check duplicate and orphan rejection, rollback and a saved customer totals query after reopening.",
+  "observed": "DAO returned 3022 and 3201. Three totals were 35050, 8900 and 0 cents after reopening.",
+  "steps": "Use a new instance. Create two tables with primary and foreign keys, save a left join query, roll back one insert and reopen.",
+  "platform": "Windows",
+  "tested_at": "2026-12-29T10:11:18Z"
+}

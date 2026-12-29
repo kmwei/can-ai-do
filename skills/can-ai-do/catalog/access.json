@@ -1,0 +1,16 @@
+{
+  "software": "Microsoft Access",
+  "aliases": [
+    "access"
+  ],
+  "tasks": [
+    {
+      "id": "access-orders",
+      "title": "Create linked orders and validate rollback",
+      "zh": "创建关联订单库并验证事务回滚",
+      "methods": [
+        "COM / DAO"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "software": "AutoCAD",
+  "aliases": [
+    "autocad",
+    "AutoCAD"
+  ],
+  "tasks": [
+    {
+      "id": "autocad-1",
+      "title": "Batch dimension drawings",
+      "zh": "批量标注图纸尺寸",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    },
+    {
+      "id": "autocad-2",
+      "title": "Update layers",
+      "zh": "批量修改图层",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    },
+    {
+      "id": "autocad-3",
+      "title": "Draw a floor plan",
+      "zh": "绘制二维平面图",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    },
+    {
+      "id": "autocad-4",
+      "title": "Extract block attributes",
+      "zh": "提取图块属性",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    },
+    {
+      "id": "autocad-5",
+      "title": "Batch print PDFs",
+      "zh": "批量打印 PDF",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    },
+    {
+      "id": "autocad-6",
+      "title": "Replace annotation text",
+      "zh": "替换标注文字",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    },
+    {
+      "id": "autocad-7",
+      "title": "Measure polyline lengths",
+      "zh": "统计多段线长度",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    },
+    {
+      "id": "autocad-8",
+      "title": "Insert standard blocks",
+      "zh": "插入标准图块",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    },
+    {
+      "id": "autocad-9",
+      "title": "Remove duplicate geometry",
+      "zh": "清理重复图元",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    },
+    {
+      "id": "autocad-10",
+      "title": "Export coordinates",
+      "zh": "导出坐标表",
+      "methods": [
+        "AutoLISP",
+        "COM API"
+      ]
+    }
+  ]
+}

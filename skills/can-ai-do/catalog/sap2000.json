@@ -1,0 +1,99 @@
+{
+  "software": "SAP2000",
+  "aliases": [
+    "sap2000",
+    "SAP2000"
+  ],
+  "tasks": [
+    {
+      "id": "sap2000-1",
+      "title": "Create a 3D frame model",
+      "zh": "创建三维框架结构模型",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    },
+    {
+      "id": "sap2000-2",
+      "title": "Assign wind and snow loads",
+      "zh": "自动施加风雪荷载",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    },
+    {
+      "id": "sap2000-3",
+      "title": "Extract internal forces",
+      "zh": "提取结构内力",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    },
+    {
+      "id": "sap2000-4",
+      "title": "Generate calculation report",
+      "zh": "自动生成计算书",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    },
+    {
+      "id": "sap2000-5",
+      "title": "Define material properties",
+      "zh": "定义材料属性",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    },
+    {
+      "id": "sap2000-6",
+      "title": "Edit frame sections",
+      "zh": "批量修改截面",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    },
+    {
+      "id": "sap2000-7",
+      "title": "Set support restraints",
+      "zh": "设置支座约束",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    },
+    {
+      "id": "sap2000-8",
+      "title": "Run modal analysis",
+      "zh": "执行模态分析",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    },
+    {
+      "id": "sap2000-9",
+      "title": "Export joint displacements",
+      "zh": "导出节点位移",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    },
+    {
+      "id": "sap2000-10",
+      "title": "Create load combinations",
+      "zh": "创建荷载组合",
+      "methods": [
+        "COM API",
+        "GUI"
+      ]
+    }
+  ]
+}

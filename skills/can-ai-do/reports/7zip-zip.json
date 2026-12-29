@@ -1,0 +1,13 @@
+{
+  "task": "7zip-zip",
+  "software": "7-Zip",
+  "title": "Round-trip a ZIP with Chinese paths",
+  "method": "CLI",
+  "version": "20.00 alpha x64",
+  "status": "passed",
+  "acceptance": "Compare four files byte-for-byte, check CRC and reject a truncated archive.",
+  "observed": "All four files matched including an empty file. Exit codes were 0, 0, 0 and 2 for the truncated copy.",
+  "steps": "Use the installed console binary, request UTF-8 ZIP filenames, test integrity, extract into a new folder and independently compare the tree.",
+  "platform": "Windows",
+  "tested_at": "2026-12-29T09:36:25Z"
+}

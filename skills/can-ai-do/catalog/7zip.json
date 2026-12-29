@@ -1,0 +1,16 @@
+{
+  "software": "7-Zip",
+  "aliases": [
+    "7zip"
+  ],
+  "tasks": [
+    {
+      "id": "7zip-zip",
+      "title": "Round-trip a ZIP with Chinese paths",
+      "zh": "创建、校验并解压中文路径 ZIP",
+      "methods": [
+        "CLI"
+      ]
+    }
+  ]
+}

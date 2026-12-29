@@ -1,0 +1,13 @@
+{
+  "task": "jianying-3",
+  "software": "剪映",
+  "title": "Place sound effects",
+  "method": "本地草稿 / Draft",
+  "version": "11.4.2.14459",
+  "status": "partial",
+  "acceptance": "Check an unpublished draft copy and distinguish structural checks from playback.",
+  "observed": "Four source fingerprints matched. Two 0.2 second clips were read back at 1 and 3 seconds. Opening, playback and saving in the editor remain untested.",
+  "steps": "Use an authorized local draft bridge on a copy, verify all original tracks and compare timeline offsets. No bridge or draft is included.",
+  "platform": "Windows",
+  "tested_at": "2026-12-29T09:14:17Z"
+}

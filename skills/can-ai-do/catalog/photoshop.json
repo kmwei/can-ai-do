@@ -1,0 +1,99 @@
+{
+  "software": "Photoshop",
+  "aliases": [
+    "photoshop",
+    "Photoshop"
+  ],
+  "tasks": [
+    {
+      "id": "photoshop-1",
+      "title": "Batch export transparent PNGs",
+      "zh": "批量导出透明 PNG",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    },
+    {
+      "id": "photoshop-2",
+      "title": "Remove backgrounds",
+      "zh": "自动移除图片背景",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    },
+    {
+      "id": "photoshop-3",
+      "title": "Resize images",
+      "zh": "批量调整图像尺寸",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    },
+    {
+      "id": "photoshop-4",
+      "title": "Replace smart objects",
+      "zh": "替换智能对象",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    },
+    {
+      "id": "photoshop-5",
+      "title": "Add watermarks",
+      "zh": "批量添加水印",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    },
+    {
+      "id": "photoshop-6",
+      "title": "Export layers",
+      "zh": "按图层导出文件",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    },
+    {
+      "id": "photoshop-7",
+      "title": "Convert color modes",
+      "zh": "批量转换色彩模式",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    },
+    {
+      "id": "photoshop-8",
+      "title": "Create layer masks",
+      "zh": "创建图层蒙版",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    },
+    {
+      "id": "photoshop-9",
+      "title": "Replace template text",
+      "zh": "替换模板文字",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    },
+    {
+      "id": "photoshop-10",
+      "title": "Crop images",
+      "zh": "批量裁剪图片",
+      "methods": [
+        "UXP",
+        "GUI"
+      ]
+    }
+  ]
+}

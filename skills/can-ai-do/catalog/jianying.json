@@ -1,0 +1,99 @@
+{
+  "software": "剪映",
+  "aliases": [
+    "jianying",
+    "CapCut"
+  ],
+  "tasks": [
+    {
+      "id": "jianying-1",
+      "title": "Batch add subtitles",
+      "zh": "批量添加字幕",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    },
+    {
+      "id": "jianying-2",
+      "title": "Trim video clips",
+      "zh": "自动剪辑视频片段",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    },
+    {
+      "id": "jianying-3",
+      "title": "Place sound effects",
+      "zh": "按时间点添加音效",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    },
+    {
+      "id": "jianying-4",
+      "title": "Replace draft media",
+      "zh": "替换草稿中的素材",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    },
+    {
+      "id": "jianying-5",
+      "title": "Create a vertical video",
+      "zh": "生成竖屏视频",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    },
+    {
+      "id": "jianying-6",
+      "title": "Apply transitions",
+      "zh": "批量设置转场",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    },
+    {
+      "id": "jianying-7",
+      "title": "Adjust music volume",
+      "zh": "调整背景音乐音量",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    },
+    {
+      "id": "jianying-8",
+      "title": "Add title text",
+      "zh": "添加片头文字",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    },
+    {
+      "id": "jianying-9",
+      "title": "Sync audio and video",
+      "zh": "对齐音频与画面",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    },
+    {
+      "id": "jianying-10",
+      "title": "Duplicate timeline clips",
+      "zh": "复制时间线片段",
+      "methods": [
+        "本地草稿 / Draft",
+        "GUI"
+      ]
+    }
+  ]
+}
