@@ -2,7 +2,17 @@
 
 [中文说明](README_CN.md) · [Contributing](CONTRIBUTING.md) · [MIT](LICENSE)
 
-**Find out what an AI agent has actually done with desktop software.** Search a task, see what was checked on a particular version, and rerun a small test on your machine.
+**Can Codex build an Excel report that still recalculates after you reopen it?** On Excel 16.0, the test reopened a workbook with 15 formulas, changed one quantity and checked that the total moved from 172,800 to 172,980. [See the test](skills/can-ai-do/scripts/workflows/excel.py).
+
+Search 52 Windows tasks offline. Three include runnable checks using synthetic files. Install the [Codex skill on skills.sh](https://skills.sh/kmwei/can-ai-do/can-ai-do) in a fresh project with Node.js and Python 3.10+.
+
+```sh
+npx skills add kmwei/can-ai-do --skill can-ai-do -a codex
+```
+
+Start a new session and ask **`$can-ai-do Which Excel tasks have been verified? Show the evidence without launching Excel.`**
+
+[Download ZIP](https://github.com/kmwei/can-ai-do/releases/latest) · [Request a Windows task](https://github.com/kmwei/can-ai-do/issues/new?template=task.md) · [Share a test result](CONTRIBUTING.md)
 
 For example, a successful ZIP command once produced unreadable Chinese filenames in another reader. The [7-Zip fixture](skills/can-ai-do/scripts/workflows/archive.py) now checks the paths and bytes with a second reader and tests a truncated copy.
 

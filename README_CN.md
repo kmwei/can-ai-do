@@ -2,7 +2,17 @@
 
 [English](README.md) · [贡献指南](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
 
-让 AI Agent 在操作桌面软件之前，先查一查别人用什么版本、什么方法做过这件事，验收到了哪一步。也可以在自己的电脑上复跑样例，保存结果。
+**Codex 做的 Excel 报表，关掉再打开，公式还能自动重算吗？** 我们用 Excel 16.0 重开含 15 个公式的报表，临时把一月销量加一件，核对总额从 172,800 变成 172,980。[查看验证脚本](skills/can-ai-do/scripts/workflows/excel.py)
+
+可离线查询 52 项 Windows 任务，其中 3 项可用模拟文件复跑。装有 Node.js 和 Python 3.10 以上版本时，可以在空项目里安装 [skills.sh 上的 Codex 技能](https://skills.sh/kmwei/can-ai-do/can-ai-do)。
+
+```powershell
+npx.cmd skills add kmwei/can-ai-do --skill can-ai-do -a codex
+```
+
+新开会话试一句 **`$can-ai-do Excel 哪些任务实测过？只看证据，先别启动软件。`**
+
+[下载 ZIP](https://github.com/kmwei/can-ai-do/releases/latest) · [提名下一个测试任务](https://github.com/kmwei/can-ai-do/issues/new?template=task.md) · [分享实测结果](CONTRIBUTING.md)
 
 例如，7-Zip 自己能解压的文件，在另一个读取器里可能显示中文乱码。这里的样例会用第二套读取器逐一核对中文路径和文件内容，再检查损坏的压缩包是否被拒绝。
 
